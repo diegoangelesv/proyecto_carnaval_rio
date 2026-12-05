@@ -24,6 +24,7 @@ BLR;Bielorrusia;be;Otro (be);Otro;0
 BLZ;Belice;en;Inglés;Inglés;0
 BOL;Bolivia;es;Español;Español;1
 BRB;Barbados;en;Inglés;Inglés;0
+BRN;Brunei Darussalam;ms;Malayo;Otro;0
 BTN;Bután;dz;Otro (dz);Otro;0
 BWA;Botsuana;en;Inglés;Inglés;0
 CAF;República Centroafricana;fr;Francés;Francés;0
@@ -40,9 +41,11 @@ COM;Comoras;ar;Árabe;Árabe;0
 CPV;Cabo Verde;pt;Portugués;Portugués;1
 CRI;Costa Rica;es;Español;Español;1
 CUB;Cuba;es;Español;Español;1
+CUW;Curazao;nl;Neerlandés;Otro;0
 CYP;Chipre;el;Griego;Otro;0
 CZE;República Checa;cs;Checo;Otro;0
 DEU;Alemania;de;Alemán;Alemán;0
+DJI;Yibuti;fr;Francés;Francés;0
 DMA;Dominica;en;Inglés;Inglés;0
 DNK;Dinamarca;da;Danés;Otro;0
 DOM;República Dominicana;es;Español;Español;1
@@ -56,6 +59,7 @@ ETH;Etiopía;am;Otro (am);Otro;0
 FIN;Finlandia;fi;Finés;Otro;0
 FJI;Fiyi;en;Inglés;Inglés;0
 FRA;Francia;fr;Francés;Francés;0
+FSM;Micronesia, Estados Federados de;en;Inglés;Inglés;0
 GAB;Gabón;fr;Francés;Francés;0
 GBR;Reino Unido;en;Inglés;Inglés;0
 GEO;Georgia;ka;Otro (ka);Otro;0
@@ -67,6 +71,7 @@ GNQ;Guinea Ecuatorial;es;Español;Español;1
 GRC;Grecia;el;Griego;Otro;0
 GRD;Granada;en;Inglés;Inglés;0
 GTM;Guatemala;es;Español;Español;1
+GUF;Guayana Francesa;fr;Francés;Francés;0
 GUY;Guyana;en;Inglés;Inglés;0
 HKG;Hong Kong;zh;Chino;Chino;0
 HND;Honduras;es;Español;Español;1
@@ -88,11 +93,13 @@ KAZ;Kazajistán;kk;Otro (kk);Otro;0
 KEN;Kenia;en;Inglés;Inglés;0
 KGZ;Kirguistán;ky;Otro (ky);Otro;0
 KHM;Camboya;km;Otro (km);Otro;0
+KIR;Kiribati;en;Inglés;Inglés;0
 KNA;San Cristóbal y Nieves;en;Inglés;Inglés;0
 KOR;Corea del Sur;ko;Coreano;Otro;0
 KWT;Kuwait;ar;Árabe;Árabe;0
 LAO;Laos;lo;Otro (lo);Otro;0
 LBN;Líbano;ar;Árabe;Árabe;0
+LBR;Liberia;en;Inglés;Inglés;0
 LBY;Libia;ar;Árabe;Árabe;0
 LCA;Santa Lucía;en;Inglés;Inglés;0
 LIE;Liechtenstein;de;Alemán;Alemán;0
@@ -106,7 +113,9 @@ MAR;Marruecos;ar;Árabe;Árabe;0
 MCO;Mónaco;fr;Francés;Francés;0
 MDA;Moldavia;ro;Rumano;Otro;0
 MDG;Madagascar;fr;Francés;Francés;0
+MDV;Islas Maldivas;dv;Otro (dv);Otro;0
 MEX;México;es;Español;Español;1
+MHL;Islas Marshall;mh;Otro (mh);Otro;0
 MKD;Macedonia del Norte;mk;Otro (mk);Otro;0
 MLI;Malí;fr;Francés;Francés;0
 MLT;Malta;mt;Otro (mt);Otro;0
@@ -125,15 +134,18 @@ NIC;Nicaragua;es;Español;Español;1
 NLD;Países Bajos;nl;Neerlandés;Otro;0
 NOR;Noruega;no;Noruego;Otro;0
 NPL;Nepal;ne;Otro (ne);Otro;0
+NRU;Nauru;na;Otro (na);Otro;0
 NZL;Nueva Zelanda;en;Inglés;Inglés;0
 OMN;Omán;ar;Árabe;Árabe;0
 PAK;Pakistán;ur;Otro (ur);Otro;0
 PAN;Panamá;es;Español;Español;1
 PER;Perú;es;Español;Español;1
 PHL;Filipinas;tl;Filipino;Otro;0
+PLW;Palaos;pau;Otro (pau);Otro;0
 PNG;Papúa Nueva Guinea;en;Inglés;Inglés;0
 POL;Polonia;pl;Polaco;Otro;0
 PRI;Puerto Rico;es;Español;Español;1
+PRK;Corea, República Democrática Popular de;ko;Coreano;Otro;0
 PRT;Portugal;pt;Portugués;Portugués;1
 PRY;Paraguay;es;Español;Español;1
 PSE;Palestina;ar;Árabe;Árabe;0
@@ -145,24 +157,32 @@ SAU;Arabia Saudita;ar;Árabe;Árabe;0
 SDN;Sudán;ar;Árabe;Árabe;0
 SEN;Senegal;fr;Francés;Francés;0
 SGP;Singapur;cmn;Chino;Chino;0
+SLB;Islas Salomón;en;Inglés;Inglés;0
 SLE;Sierra Leona;en;Inglés;Inglés;0
 SLV;El Salvador;es;Español;Español;1
 SMR;San Marino;it;Italiano;Italiano;0
 SOM;Somalia;so;Otro (so);Otro;0
 SRB;Serbia;sr;Otro (sr);Otro;0
+SSD;Sudán del Sur;en;Inglés;Inglés;0
 STP;Santo Tomé y Príncipe;pt;Portugués;Portugués;1
 SUR;Surinam;nl;Neerlandés;Otro;0
 SVK;Eslovaquia;sk;Eslovaco;Otro;0
 SVN;Eslovenia;sl;Otro (sl);Otro;0
 SWE;Suecia;sv;Sueco;Otro;0
+SWZ;Esuatini;en;Inglés;Inglés;0
+SYC;Seychelles;en;Inglés;Inglés;0
 SYR;Siria;ar;Árabe;Árabe;0
+TCD;Chad;fr;Francés;Francés;0
 TGO;Togo;fr;Francés;Francés;0
 THA;Tailandia;th;Tailandés;Otro;0
 TJK;Tayikistán;tg;Otro (tg);Otro;0
 TKM;Turkmenistán;tk;Otro (tk);Otro;0
+TLS;Timor Oriental;tet;Otro (tet);Otro;0
+TON;Tonga;to;Otro (to);Otro;0
 TTO;Trinidad y Tobago;en;Inglés;Inglés;0
 TUN;Túnez;ar;Árabe;Árabe;0
 TUR;Turquía;tr;Turco;Otro;0
+TUV;Tuvalu;tvl;Otro (tvl);Otro;0
 TWN;Taiwán;zh;Chino;Chino;0
 TZA;Tanzania;sw;Suajili;Otro;0
 UGA;Uganda;en;Inglés;Inglés;0
@@ -175,6 +195,7 @@ VCT;San Vicente y las Granadinas;en;Inglés;Inglés;0
 VEN;Venezuela;es;Español;Español;1
 VNM;Vietnam;vi;Vietnamita;Otro;0
 VUT;Vanuatu;bi;Otro (bi);Otro;0
+WSM;Samoa;sm;Otro (sm);Otro;0
 XKX;Kosovo;sq;Otro (sq);Otro;0
 YEM;Yemen;ar;Árabe;Árabe;0
 ZAF;Sudáfrica;zu;Zulú;Otro;0

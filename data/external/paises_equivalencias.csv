@@ -129,7 +129,7 @@ Palestina;PSE;Palestina;
 Panamá;PAN;Panamá;
 Papua Nova Guiné;PNG;Papúa Nueva Guinea;
 Paquistão;PAK;Pakistán;
-Países não especificados;;;Sin país asignable (categoría residual)
+Países não especificados;;;Sin país asignable (categoría residual: agrupa países no detallados)
 Paraguai;PRY;Paraguay;
 Peru;PER;Perú;
 Polônia;POL;Polonia;
@@ -181,3 +181,30 @@ Venezuela;VEN;Venezuela;
 Vietnã;VNM;Vietnam;
 Zâmbia;ZMB;Zambia;
 Zimbábue;ZWE;Zimbabue;
+Brunei;BRN;Brunei Darussalam;
+Chade;TCD;Chad;
+Coreia do Norte;PRK;Corea, República Democrática Popular de;
+Djibouti;DJI;Yibuti;
+Ilhas Marshall;MHL;Islas Marshall;
+Ilhas Salomão;SLB;Islas Salomón;
+Kiribati;KIR;Kiribati;
+Libéria;LBR;Liberia;
+Maldivas;MDV;Islas Maldivas;
+Micronésia;FSM;Micronesia, Estados Federados de;
+Nauru;NRU;Nauru;
+Palau;PLW;Palaos;
+Samoa;WSM;Samoa;
+Seichelles;SYC;Seychelles;
+Suazilândia;SWZ;Esuatini;
+Sudão do Sul;SSD;Sudán del Sur;
+Timor Leste;TLS;Timor Oriental;
+Tonga;TON;Tonga;
+Tuvalu;TUV;Tuvalu;
+Guiana Francesa;GUF;Guayana Francesa;
+Curaçao;CUW;Curazao;
+Outros países;;;Sin país asignable (categoría residual: agrupa países no detallados)
+Outros países da América Central e Caribe;;;Sin país asignable (categoría residual: agrupa países no detallados)
+Outros países da Europa;;;Sin país asignable (categoría residual: agrupa países no detallados)
+Outros países da Oceania;;;Sin país asignable (categoría residual: agrupa países no detallados)
+Outros países da África;;;Sin país asignable (categoría residual: agrupa países no detallados)
+Outros países da Ásia;;;Sin país asignable (categoría residual: agrupa países no detallados)

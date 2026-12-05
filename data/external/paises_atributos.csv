@@ -24,6 +24,7 @@ BLR;Bielorrusia;Europa;Europa;Minsk;53.9002;27.5665;10873;Norte;Templada;geoname
 BLZ;Belice;América;América del Norte y Central;Belmopan;17.2538;-88.764;6671;Norte;Tropical;geonames
 BOL;Bolivia;América;América del Sur;Sucre;-19.0333;-65.2627;2331;Sur;Tropical;geonames
 BRB;Barbados;América;América del Norte y Central;Bridgetown;13.1073;-59.6202;4387;Norte;Tropical;geonames
+BRN;Brunei Darussalam;Asia;Asia;Bandar Seri Begawan;4.8903;114.9401;16927;Norte;Tropical;geonames
 BTN;Bután;Asia;Asia;Thimphu;27.4661;89.6419;15268;Norte;Templada;geonames
 BWA;Botsuana;África;África;Gaborone;-24.6545;25.9086;6953;Sur;Templada;geonames
 CAF;República Centroafricana;África;África;Bangui;4.3612;18.555;7348;Norte;Tropical;geonames
@@ -40,9 +41,11 @@ COM;Comoras;África;África;Moroni;-11.7022;43.2551;9144;Sur;Tropical;geonames
 CPV;Cabo Verde;África;África;Praia;14.9315;-23.5125;4720;Norte;Tropical;geonames
 CRI;Costa Rica;América;América del Norte y Central;San Jose;9.9339;-84.0849;5759;Norte;Tropical;geonames
 CUB;Cuba;América;América del Norte y Central;Havana;23.133;-82.383;6646;Norte;Tropical;geonames
+CUW;Curazao;América;América del Norte y Central; Willemstad;12.1225;-68.8864;4797;Norte;Tropical;geonames
 CYP;Chipre;Europa;Europa;Nicosia;35.1728;33.354;10318;Norte;Templada;geonames
 CZE;República Checa;Europa;Europa;Prague;50.088;14.4208;9892;Norte;Templada;geonames
 DEU;Alemania;Europa;Europa;Berlin;52.5244;13.4105;10009;Norte;Templada;geonames
+DJI;Yibuti;África;África;Djibouti;11.589;43.145;10137;Norte;Tropical;geonames
 DMA;Dominica;América;América del Norte y Central;Roseau;15.3017;-61.3881;4688;Norte;Tropical;geonames
 DNK;Dinamarca;Europa;Europa;Copenhagen;55.6759;12.5655;10193;Norte;Templada;geonames
 DOM;República Dominicana;América;América del Norte y Central;Santo Domingo;18.4719;-69.8923;5440;Norte;Tropical;geonames
@@ -56,6 +59,7 @@ ETH;Etiopía;África;África;Addis Ababa;9.025;38.7469;9582;Norte;Tropical;geona
 FIN;Finlandia;Europa;Europa;Helsinki;60.1695;24.9354;11075;Norte;Templada;geonames
 FJI;Fiyi;Oceanía;Oceanía;Suva;-18.1368;178.4253;13592;Sur;Tropical;geonames
 FRA;Francia;Europa;Europa;Paris;48.8534;2.3488;9167;Norte;Templada;geonames
+FSM;Micronesia, Estados Federados de;Oceanía;Oceanía;Palikir;6.9248;158.1611;17122;Norte;Tropical;geonames
 GAB;Gabón;África;África;Libreville;0.3924;9.4536;6248;Norte;Tropical;geonames
 GBR;Reino Unido;Europa;Europa;London;51.5085;-0.1257;9278;Norte;Templada;geonames
 GEO;Georgia;Asia;Asia;Tbilisi;41.6914;44.8341;11519;Norte;Templada;geonames
@@ -67,6 +71,7 @@ GNQ;Guinea Ecuatorial;África;África;Ciudad de la Paz;1.5925;10.8236;6445;Norte
 GRC;Grecia;Europa;Europa;Athens;37.9838;23.7278;9719;Norte;Templada;geonames
 GRD;Granada;América;América del Norte y Central;St. George's;12.0529;-61.7523;4382;Norte;Tropical;geonames
 GTM;Guatemala;América;América del Norte y Central;Guatemala City;14.6407;-90.5133;6631;Norte;Tropical;geonames
+GUF;Guayana Francesa;América;América del Sur;Cayenne;4.9381;-52.3346;3252;Norte;Tropical;geonames
 GUY;Guyana;América;América del Sur;Georgetown;6.8045;-58.1553;3684;Norte;Tropical;geonames
 HKG;Hong Kong;Asia;Asia;Hong Kong;22.2783;114.1747;17691;Norte;Tropical;geonames
 HND;Honduras;América;América del Norte y Central;Tegucigalpa;14.0818;-87.2068;6315;Norte;Tropical;geonames
@@ -88,11 +93,13 @@ KAZ;Kazajistán;Asia;Asia;Nur-Sultan;51.1801;71.446;13671;Norte;Templada;geoname
 KEN;Kenia;África;África;Nairobi;-1.2833;36.8167;8927;Sur;Tropical;geonames
 KGZ;Kirguistán;Asia;Asia;Bishkek;42.87;74.59;13944;Norte;Templada;geonames
 KHM;Camboya;Asia;Asia;Phnom Penh;11.5625;104.916;16409;Norte;Tropical;geonames
+KIR;Kiribati;Oceanía;Oceanía;Tarawa;1.3278;172.977;15436;Norte;Tropical;geonames
 KNA;San Cristóbal y Nieves;América;América del Norte y Central;Basseterre;17.2955;-62.725;4950;Norte;Tropical;geonames
 KOR;Corea del Sur;Asia;Asia;Seoul;37.566;126.9784;18133;Norte;Templada;geonames
 KWT;Kuwait;Asia;Asia;Kuwait City;29.367;47.9743;11336;Norte;Templada;geonames
 LAO;Laos;Asia;Asia;Vientiane;17.9667;102.6;16415;Norte;Tropical;geonames
 LBN;Líbano;Asia;Asia;Beirut;33.8933;35.5016;10434;Norte;Templada;geonames
+LBR;Liberia;África;África;Monrovia;6.3005;-10.7969;4789;Norte;Tropical;geonames
 LBY;Libia;África;África;Tripoli;32.8874;13.1873;8613;Norte;Templada;geonames
 LCA;Santa Lucía;América;América del Norte y Central;Castries;13.9957;-61.0061;4539;Norte;Tropical;geonames
 LIE;Liechtenstein;Europa;Europa;Vaduz;47.1415;9.5215;9405;Norte;Templada;geonames
@@ -106,7 +113,9 @@ MAR;Marruecos;África;África;Rabat;34.0132;-6.8326;7404;Norte;Templada;geonames
 MCO;Mónaco;Europa;Europa;Monaco;43.7372;7.4215;9026;Norte;Templada;geonames
 MDA;Moldavia;Europa;Europa;Chisinau;47.009;28.8594;10588;Norte;Templada;geonames
 MDG;Madagascar;África;África;Antananarivo;-18.9137;47.5361;9271;Sur;Tropical;geonames
+MDV;Islas Maldivas;Asia;Asia;Male;4.1752;73.5092;12916;Norte;Tropical;geonames
 MEX;México;América;América del Norte y Central;Mexico City;19.4285;-99.1277;7683;Norte;Tropical;geonames
+MHL;Islas Marshall;Oceanía;Oceanía;Majuro;7.0897;171.3803;15925;Norte;Tropical;geonames
 MKD;Macedonia del Norte;Europa;Europa;Skopje;41.9965;21.4314;9796;Norte;Templada;geonames
 MLI;Malí;África;África;Bamako;12.6091;-7.9752;5503;Norte;Tropical;geonames
 MLT;Malta;Europa;Europa;Valletta;35.8997;14.5148;8915;Norte;Templada;geonames
@@ -125,15 +134,18 @@ NIC;Nicaragua;América;América del Norte y Central;Managua;12.1328;-86.2504;609
 NLD;Países Bajos;Europa;Europa;Amsterdam;52.374;4.8897;9577;Norte;Templada;geonames
 NOR;Noruega;Europa;Europa;Oslo;59.9127;10.7461;10421;Norte;Templada;geonames
 NPL;Nepal;Asia;Asia;Kathmandu;27.7017;85.3206;14846;Norte;Templada;geonames
+NRU;Nauru;Oceanía;Oceanía;Yaren;-0.5508;166.9252;15843;Sur;Tropical;geonames
 NZL;Nueva Zelanda;Oceanía;Oceanía;Wellington;-41.2866;174.7756;11875;Sur;Templada;geonames
 OMN;Omán;Asia;Asia;Muscat;23.5841;58.4078;12118;Norte;Templada;geonames
 PAK;Pakistán;Asia;Asia;Islamabad;33.7215;73.0433;13752;Norte;Templada;geonames
 PAN;Panamá;América;América del Norte y Central;Panama City;8.9936;-79.5197;5313;Norte;Tropical;geonames
 PER;Perú;América;América del Sur;Lima;-12.0432;-77.0282;3777;Sur;Tropical;geonames
 PHL;Filipinas;Asia;Asia;Manila;14.6042;120.9822;18111;Norte;Tropical;geonames
+PLW;Palaos;Oceanía;Oceanía;Melekeok;7.5006;134.6243;18286;Norte;Tropical;countryinfo
 PNG;Papúa Nueva Guinea;Oceanía;Oceanía;Port Moresby;-9.4772;147.1509;16243;Sur;Tropical;geonames
 POL;Polonia;Europa;Europa;Warsaw;52.2298;21.0118;10403;Norte;Templada;geonames
 PRI;Puerto Rico;América;América del Norte y Central;San Juan;18.4663;-66.1057;5232;Norte;Tropical;geonames
+PRK;Corea, República Democrática Popular de;Asia;Asia;Pyongyang;39.0339;125.7543;17938;Norte;Templada;geonames
 PRT;Portugal;Europa;Europa;Lisbon;38.7251;-9.1498;7715;Norte;Templada;geonames
 PRY;Paraguay;América;América del Sur;Asuncion;-25.2865;-57.647;1492;Sur;Templada;geonames
 PSE;Palestina;Asia;Asia;East Jerusalem;31.7834;35.2339;10311;Norte;Templada;geonames
@@ -145,24 +157,32 @@ SAU;Arabia Saudita;Asia;Asia;Riyadh;24.6877;46.7219;11038;Norte;Templada;geoname
 SDN;Sudán;África;África;Khartoum;15.5518;32.5324;9275;Norte;Tropical;geonames
 SEN;Senegal;África;África;Dakar;14.6937;-17.4441;5032;Norte;Tropical;geonames
 SGP;Singapur;Asia;Asia;Singapore;1.2897;103.8501;15721;Norte;Tropical;geonames
+SLB;Islas Salomón;Oceanía;Oceanía;Honiara;-9.4333;159.95;15626;Sur;Tropical;geonames
 SLE;Sierra Leona;África;África;Freetown;8.4871;-13.2356;4775;Norte;Tropical;geonames
 SLV;El Salvador;América;América del Norte y Central;San Salvador;13.6893;-89.1872;6453;Norte;Tropical;geonames
 SMR;San Marino;Europa;Europa;San Marino;43.9367;12.4464;9341;Norte;Templada;geonames
 SOM;Somalia;África;África;Mogadishu;2.0371;45.3438;9944;Norte;Tropical;geonames
 SRB;Serbia;Europa;Europa;Belgrade;44.804;20.4651;9906;Norte;Templada;geonames
+SSD;Sudán del Sur;África;África;Juba;4.8517;31.5825;8670;Norte;Tropical;geonames
 STP;Santo Tomé y Príncipe;África;África;Sao Tome;0.3376;6.7299;5979;Norte;Tropical;geonames
 SUR;Surinam;América;América del Sur;Paramaribo;5.8664;-55.1668;3455;Norte;Tropical;geonames
 SVK;Eslovaquia;Europa;Europa;Bratislava;48.1482;17.1067;9913;Norte;Templada;geonames
 SVN;Eslovenia;Europa;Europa;Ljubljana;46.0511;14.5051;9615;Norte;Templada;geonames
 SWE;Suecia;Europa;Europa;Stockholm;59.3294;18.0687;10702;Norte;Templada;geonames
+SWZ;Esuatini;África;África;Mbabane;-26.3167;31.1333;7414;Sur;Templada;geonames
+SYC;Seychelles;África;África;Victoria;-4.62;55.455;10687;Sur;Tropical;geonames
 SYR;Siria;Asia;Asia;Damascus;33.5102;36.2913;10482;Norte;Templada;geonames
+TCD;Chad;África;África;N'Djamena;12.1067;15.0444;7436;Norte;Tropical;geonames
 TGO;Togo;África;África;Lome;6.1287;1.2215;5805;Norte;Tropical;geonames
 THA;Tailandia;Asia;Asia;Bangkok;13.754;100.5014;16060;Norte;Tropical;geonames
 TJK;Tayikistán;Asia;Asia;Dushanbe;38.5358;68.779;13431;Norte;Templada;geonames
 TKM;Turkmenistán;Asia;Asia;Ashgabat;37.95;58.3833;12525;Norte;Templada;geonames
+TLS;Timor Oriental;Oceanía;Oceanía;Dili;-8.5586;125.5736;16308;Sur;Tropical;geonames
+TON;Tonga;Oceanía;Oceanía;Nuku'alofa;-21.1368;-175.2011;12874;Sur;Tropical;geonames
 TTO;Trinidad y Tobago;América;América del Norte y Central;Port of Spain;10.6667;-61.5189;4234;Norte;Tropical;geonames
 TUN;Túnez;África;África;Tunis;36.819;10.1658;8679;Norte;Templada;geonames
 TUR;Turquía;Asia;Asia;Ankara;39.9199;32.8543;10513;Norte;Templada;geonames
+TUV;Tuvalu;Oceanía;Oceanía;Funafuti;-8.5243;179.1942;14231;Sur;Tropical;geonames
 TWN;Taiwán;Asia;Asia;Taipei;25.0531;121.5264;18443;Norte;Templada;geonames
 TZA;Tanzania;África;África;Dodoma;-6.1722;35.7395;8608;Sur;Tropical;geonames
 UGA;Uganda;África;África;Kampala;0.3163;32.5822;8565;Norte;Tropical;geonames
@@ -175,6 +195,7 @@ VCT;San Vicente y las Granadinas;América;América del Norte y Central;Kingstown
 VEN;Venezuela;América;América del Sur;Caracas;10.488;-66.8792;4522;Norte;Tropical;geonames
 VNM;Vietnam;Asia;Asia;Hanoi;21.0245;105.8412;16819;Norte;Tropical;geonames
 VUT;Vanuatu;Oceanía;Oceanía;Port Vila;-17.7365;168.3137;14346;Sur;Tropical;geonames
+WSM;Samoa;Oceanía;Oceanía;Apia;-13.8333;-171.7667;13088;Sur;Tropical;geonames
 XKX;Kosovo;Europa;Europa;Pristina;42.6629;21.1655;9819;Norte;Templada;manual
 YEM;Yemen;Asia;Asia;Sanaa;15.3545;44.2065;10406;Norte;Tropical;geonames
 ZAF;Sudáfrica;África;África;Pretoria;-25.7449;28.1878;7146;Sur;Templada;geonames

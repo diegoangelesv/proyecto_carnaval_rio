@@ -6,14 +6,14 @@ Todas las tablas usan separador `;` y codificación UTF-8. La columna de unión 
 
 | Archivo | Una fila por… | Filas | Se une por |
 |---|---|---|---|
-| `paises_equivalencias.csv` | nombre de país del CSV de llegadas | 182 | `nome_pais_correto` → `iso3` |
-| `paises_atributos.csv` | país | 181 | `iso3` |
+| `paises_equivalencias.csv` | nombre de país del CSV de llegadas (2022–2026) | 209 | `nome_pais_correto` → `iso3` |
+| `paises_atributos.csv` | país | 202 | `iso3` |
 | `distancia` (columna de `paises_atributos.csv`) | país | — | `iso3` |
-| `visas_brasil_por_ano.csv` | país y año (2015–2026) | 2.172 | `iso3` + `ano` |
-| `estacion_origen_carnaval.csv` | país y año (2015–2026) | 2.172 | `iso3` + `ano` |
+| `visas_brasil_por_ano.csv` | país y año (2015–2026) | 2.424 | `iso3` + `ano` |
+| `estacion_origen_carnaval.csv` | país y año (2015–2026) | 2.424 | `iso3` + `ano` |
 | `fechas_carnaval.csv` | año | 12 | `ano` |
 | `clima_rio_carnaval.csv` (se genera con el script) | año | 12 | `ano` |
-| `paises_idioma.csv` | país | 181 | `iso3` |
+| `paises_idioma.csv` | país | 202 | `iso3` |
 | `banco_mundial_por_ano.csv` (se genera con el script) | país y año del dato (2014–2025) | ~2.600 | `iso3` + `ano_carnaval` |
 | `clasificacion_ingresos.csv` (se genera con el script) | país | ~217 | `iso3` |
 
@@ -23,14 +23,14 @@ Todas las tablas usan separador `;` y codificación UTF-8. La columna de unión 
 
 **Para qué sirve:** el CSV del Ministério do Turismo nombra los países en portugués (`Alemanha`, `República da Coreia`) y las demás fuentes usan códigos ISO3. Esta tabla traduce cada nombre a su código para poder hacer los `merge`.
 
-**Fuente de los nombres:** columna `nome_pais_correto` del archivo `base_chegadas_2026_acum_08_agosto.csv` del portal de datos abiertos del Ministério do Turismo ([dados.turismo.gov.br](https://dados.turismo.gov.br/dataset/chegada-de-turistas-internacionais)).
+**Fuente de los nombres:** columnas de país de los CSV de llegadas de 2022 a 2026 del portal de datos abiertos del Ministério do Turismo ([dados.turismo.gov.br](https://dados.turismo.gov.br/dataset/chegada-de-turistas-internacionais)): `País` en 2022–2024 y `nome_pais_correto` en 2025–2026.
 
 **Metodología:**
 1. Cada nombre se compara con la traducción oficial al portugués de Brasil de la norma ISO 3166-1, incluida en la librería de Python `pycountry` (catálogo iso-codes de Debian).
 2. Los nombres que no coinciden con la traducción estándar se asignaron a mano (por ejemplo, `Holanda` → `NLD`, `China, Hong Kong` → `HKG`, `Mianma` → `MMR`, `República do Kosovo` → `XKX`).
-3. `Antilhas Holandesas` (territorio disuelto en 2010) recibe el código histórico `ANT`. `Países não especificados` queda sin código porque no es un país.
+3. `Antilhas Holandesas` (territorio disuelto en 2010) recibe el código histórico `ANT`; `Guiana Francesa` (`GUF`) y `Curaçao` (`CUW`) siguen, para el visado, el régimen de Francia y Países Bajos. `Países não especificados` y las categorías `Outros países…` quedan sin código porque agrupan varios países.
 
-**Comprobación obligatoria en el notebook:** la lista de nombres se obtuvo del archivo de 2026. Los CSV de otros años pueden escribir algún país de otra forma. Al unir, usar `indicator=True` y revisar los nombres que queden sin `iso3`; si aparece alguno, añadirlo a esta tabla.
+**Comprobación:** con los cinco CSV de 2022–2026 del repositorio, todos los nombres de país tienen equivalencia salvo las categorías residuales. Si se añaden años anteriores, revisar con `indicator=True` los nombres que queden sin `iso3`.
 
 ---
 
