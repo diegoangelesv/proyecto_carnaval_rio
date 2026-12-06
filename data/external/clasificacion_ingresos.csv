@@ -1,0 +1,218 @@
+iso3;nombre_bm;codigo_ingresos;clasificacion_ingresos;clasificacion_orden
+ABW;Aruba;HIC;Ingreso alto;4
+AFG;Afghanistan;LIC;Ingreso bajo;1
+AGO;Angola;LMC;Ingreso medio-bajo;2
+ALB;Albania;UMC;Ingreso medio-alto;3
+AND;Andorra;HIC;Ingreso alto;4
+ARE;United Arab Emirates;HIC;Ingreso alto;4
+ARG;Argentina;UMC;Ingreso medio-alto;3
+ARM;Armenia;UMC;Ingreso medio-alto;3
+ASM;American Samoa;HIC;Ingreso alto;4
+ATG;Antigua and Barbuda;HIC;Ingreso alto;4
+AUS;Australia;HIC;Ingreso alto;4
+AUT;Austria;HIC;Ingreso alto;4
+AZE;Azerbaijan;UMC;Ingreso medio-alto;3
+BDI;Burundi;LIC;Ingreso bajo;1
+BEL;Belgium;HIC;Ingreso alto;4
+BEN;Benin;LMC;Ingreso medio-bajo;2
+BFA;Burkina Faso;LIC;Ingreso bajo;1
+BGD;Bangladesh;LMC;Ingreso medio-bajo;2
+BGR;Bulgaria;HIC;Ingreso alto;4
+BHR;Bahrain;HIC;Ingreso alto;4
+BHS;Bahamas, The;HIC;Ingreso alto;4
+BIH;Bosnia and Herzegovina;UMC;Ingreso medio-alto;3
+BLR;Belarus;UMC;Ingreso medio-alto;3
+BLZ;Belize;UMC;Ingreso medio-alto;3
+BMU;Bermuda;HIC;Ingreso alto;4
+BOL;Bolivia;LMC;Ingreso medio-bajo;2
+BRA;Brazil;UMC;Ingreso medio-alto;3
+BRB;Barbados;HIC;Ingreso alto;4
+BRN;Brunei Darussalam;HIC;Ingreso alto;4
+BTN;Bhutan;LMC;Ingreso medio-bajo;2
+BWA;Botswana;UMC;Ingreso medio-alto;3
+CAF;Central African Republic;LIC;Ingreso bajo;1
+CAN;Canada;HIC;Ingreso alto;4
+CHE;Switzerland;HIC;Ingreso alto;4
+CHI;Channel Islands;HIC;Ingreso alto;4
+CHL;Chile;HIC;Ingreso alto;4
+CHN;China;UMC;Ingreso medio-alto;3
+CIV;Cote d'Ivoire;LMC;Ingreso medio-bajo;2
+CMR;Cameroon;LMC;Ingreso medio-bajo;2
+COD;Congo, Dem. Rep.;LIC;Ingreso bajo;1
+COG;Congo, Rep.;LMC;Ingreso medio-bajo;2
+COL;Colombia;UMC;Ingreso medio-alto;3
+COM;Comoros;LMC;Ingreso medio-bajo;2
+CPV;Cabo Verde;UMC;Ingreso medio-alto;3
+CRI;Costa Rica;HIC;Ingreso alto;4
+CUB;Cuba;UMC;Ingreso medio-alto;3
+CUW;Curacao;HIC;Ingreso alto;4
+CYM;Cayman Islands;HIC;Ingreso alto;4
+CYP;Cyprus;HIC;Ingreso alto;4
+CZE;Czechia;HIC;Ingreso alto;4
+DEU;Germany;HIC;Ingreso alto;4
+DJI;Djibouti;LMC;Ingreso medio-bajo;2
+DMA;Dominica;UMC;Ingreso medio-alto;3
+DNK;Denmark;HIC;Ingreso alto;4
+DOM;Dominican Republic;UMC;Ingreso medio-alto;3
+DZA;Algeria;UMC;Ingreso medio-alto;3
+ECU;Ecuador;UMC;Ingreso medio-alto;3
+EGY;Egypt, Arab Rep.;LMC;Ingreso medio-bajo;2
+ERI;Eritrea;LIC;Ingreso bajo;1
+ESP;Spain;HIC;Ingreso alto;4
+EST;Estonia;HIC;Ingreso alto;4
+ETH;Ethiopia;LIC;Ingreso bajo;1
+FIN;Finland;HIC;Ingreso alto;4
+FJI;Fiji;UMC;Ingreso medio-alto;3
+FRA;France;HIC;Ingreso alto;4
+FRO;Faroe Islands;HIC;Ingreso alto;4
+FSM;Micronesia, Fed. Sts.;UMC;Ingreso medio-alto;3
+GAB;Gabon;UMC;Ingreso medio-alto;3
+GBR;United Kingdom;HIC;Ingreso alto;4
+GEO;Georgia;UMC;Ingreso medio-alto;3
+GHA;Ghana;LMC;Ingreso medio-bajo;2
+GIB;Gibraltar;HIC;Ingreso alto;4
+GIN;Guinea;LMC;Ingreso medio-bajo;2
+GMB;Gambia, The;LIC;Ingreso bajo;1
+GNB;Guinea-Bissau;LIC;Ingreso bajo;1
+GNQ;Equatorial Guinea;UMC;Ingreso medio-alto;3
+GRC;Greece;HIC;Ingreso alto;4
+GRD;Grenada;UMC;Ingreso medio-alto;3
+GRL;Greenland;HIC;Ingreso alto;4
+GTM;Guatemala;UMC;Ingreso medio-alto;3
+GUM;Guam;HIC;Ingreso alto;4
+GUY;Guyana;HIC;Ingreso alto;4
+HKG;Hong Kong SAR, China;HIC;Ingreso alto;4
+HND;Honduras;LMC;Ingreso medio-bajo;2
+HRV;Croatia;HIC;Ingreso alto;4
+HTI;Haiti;LMC;Ingreso medio-bajo;2
+HUN;Hungary;HIC;Ingreso alto;4
+IDN;Indonesia;UMC;Ingreso medio-alto;3
+IMN;Isle of Man;HIC;Ingreso alto;4
+IND;India;LMC;Ingreso medio-bajo;2
+IRL;Ireland;HIC;Ingreso alto;4
+IRN;Iran, Islamic Rep.;UMC;Ingreso medio-alto;3
+IRQ;Iraq;UMC;Ingreso medio-alto;3
+ISL;Iceland;HIC;Ingreso alto;4
+ISR;Israel;HIC;Ingreso alto;4
+ITA;Italy;HIC;Ingreso alto;4
+JAM;Jamaica;UMC;Ingreso medio-alto;3
+JOR;Jordan;UMC;Ingreso medio-alto;3
+JPN;Japan;HIC;Ingreso alto;4
+KAZ;Kazakhstan;UMC;Ingreso medio-alto;3
+KEN;Kenya;LMC;Ingreso medio-bajo;2
+KGZ;Kyrgyz Republic;LMC;Ingreso medio-bajo;2
+KHM;Cambodia;LMC;Ingreso medio-bajo;2
+KIR;Kiribati;LMC;Ingreso medio-bajo;2
+KNA;St. Kitts and Nevis;HIC;Ingreso alto;4
+KOR;Korea, Rep.;HIC;Ingreso alto;4
+KWT;Kuwait;HIC;Ingreso alto;4
+LAO;Lao PDR;LMC;Ingreso medio-bajo;2
+LBN;Lebanon;LMC;Ingreso medio-bajo;2
+LBR;Liberia;LIC;Ingreso bajo;1
+LBY;Libya;UMC;Ingreso medio-alto;3
+LCA;St. Lucia;UMC;Ingreso medio-alto;3
+LIE;Liechtenstein;HIC;Ingreso alto;4
+LKA;Sri Lanka;UMC;Ingreso medio-alto;3
+LSO;Lesotho;LMC;Ingreso medio-bajo;2
+LTU;Lithuania;HIC;Ingreso alto;4
+LUX;Luxembourg;HIC;Ingreso alto;4
+LVA;Latvia;HIC;Ingreso alto;4
+MAC;Macao SAR, China;HIC;Ingreso alto;4
+MAF;St. Martin (French part);HIC;Ingreso alto;4
+MAR;Morocco;LMC;Ingreso medio-bajo;2
+MCO;Monaco;HIC;Ingreso alto;4
+MDA;Moldova;UMC;Ingreso medio-alto;3
+MDG;Madagascar;LIC;Ingreso bajo;1
+MDV;Maldives;UMC;Ingreso medio-alto;3
+MEX;Mexico;UMC;Ingreso medio-alto;3
+MHL;Marshall Islands;UMC;Ingreso medio-alto;3
+MKD;North Macedonia;UMC;Ingreso medio-alto;3
+MLI;Mali;LIC;Ingreso bajo;1
+MLT;Malta;HIC;Ingreso alto;4
+MMR;Myanmar;LMC;Ingreso medio-bajo;2
+MNE;Montenegro;UMC;Ingreso medio-alto;3
+MNG;Mongolia;UMC;Ingreso medio-alto;3
+MNP;Northern Mariana Islands;HIC;Ingreso alto;4
+MOZ;Mozambique;LIC;Ingreso bajo;1
+MRT;Mauritania;LMC;Ingreso medio-bajo;2
+MUS;Mauritius;UMC;Ingreso medio-alto;3
+MWI;Malawi;LIC;Ingreso bajo;1
+MYS;Malaysia;UMC;Ingreso medio-alto;3
+NAM;Namibia;LMC;Ingreso medio-bajo;2
+NCL;New Caledonia;HIC;Ingreso alto;4
+NER;Niger;LIC;Ingreso bajo;1
+NGA;Nigeria;LMC;Ingreso medio-bajo;2
+NIC;Nicaragua;LMC;Ingreso medio-bajo;2
+NLD;Netherlands;HIC;Ingreso alto;4
+NOR;Norway;HIC;Ingreso alto;4
+NPL;Nepal;LMC;Ingreso medio-bajo;2
+NRU;Naoero;HIC;Ingreso alto;4
+NZL;New Zealand;HIC;Ingreso alto;4
+OMN;Oman;HIC;Ingreso alto;4
+PAK;Pakistan;LMC;Ingreso medio-bajo;2
+PAN;Panama;HIC;Ingreso alto;4
+PER;Peru;UMC;Ingreso medio-alto;3
+PHL;Philippines;UMC;Ingreso medio-alto;3
+PLW;Palau;HIC;Ingreso alto;4
+PNG;Papua New Guinea;LMC;Ingreso medio-bajo;2
+POL;Poland;HIC;Ingreso alto;4
+PRI;Puerto Rico (US);HIC;Ingreso alto;4
+PRK;Korea, Dem. People's Rep.;LIC;Ingreso bajo;1
+PRT;Portugal;HIC;Ingreso alto;4
+PRY;Paraguay;UMC;Ingreso medio-alto;3
+PSE;West Bank and Gaza;LMC;Ingreso medio-bajo;2
+PYF;French Polynesia;HIC;Ingreso alto;4
+QAT;Qatar;HIC;Ingreso alto;4
+ROU;Romania;HIC;Ingreso alto;4
+RUS;Russian Federation;HIC;Ingreso alto;4
+RWA;Rwanda;LIC;Ingreso bajo;1
+SAU;Saudi Arabia;HIC;Ingreso alto;4
+SDN;Sudan;LIC;Ingreso bajo;1
+SEN;Senegal;LMC;Ingreso medio-bajo;2
+SGP;Singapore;HIC;Ingreso alto;4
+SLB;Solomon Islands;LMC;Ingreso medio-bajo;2
+SLE;Sierra Leone;LIC;Ingreso bajo;1
+SLV;El Salvador;UMC;Ingreso medio-alto;3
+SMR;San Marino;HIC;Ingreso alto;4
+SOM;Somalia, Fed. Rep.;LIC;Ingreso bajo;1
+SRB;Serbia;UMC;Ingreso medio-alto;3
+SSD;South Sudan;LIC;Ingreso bajo;1
+STP;Sao Tome and Principe;LMC;Ingreso medio-bajo;2
+SUR;Suriname;UMC;Ingreso medio-alto;3
+SVK;Slovak Republic;HIC;Ingreso alto;4
+SVN;Slovenia;HIC;Ingreso alto;4
+SWE;Sweden;HIC;Ingreso alto;4
+SWZ;Eswatini;LMC;Ingreso medio-bajo;2
+SXM;Sint Maarten (Dutch part);HIC;Ingreso alto;4
+SYC;Seychelles;HIC;Ingreso alto;4
+SYR;Syrian Arab Republic;LIC;Ingreso bajo;1
+TCA;Turks and Caicos Islands;HIC;Ingreso alto;4
+TCD;Chad;LIC;Ingreso bajo;1
+TGO;Togo;LMC;Ingreso medio-bajo;2
+THA;Thailand;UMC;Ingreso medio-alto;3
+TJK;Tajikistan;LMC;Ingreso medio-bajo;2
+TKM;Turkmenistan;UMC;Ingreso medio-alto;3
+TLS;Timor-Leste;LMC;Ingreso medio-bajo;2
+TON;Tonga;UMC;Ingreso medio-alto;3
+TTO;Trinidad and Tobago;HIC;Ingreso alto;4
+TUN;Tunisia;LMC;Ingreso medio-bajo;2
+TUR;Turkiye;UMC;Ingreso medio-alto;3
+TUV;Tuvalu;UMC;Ingreso medio-alto;3
+TZA;Tanzania;LMC;Ingreso medio-bajo;2
+UGA;Uganda;LIC;Ingreso bajo;1
+UKR;Ukraine;UMC;Ingreso medio-alto;3
+URY;Uruguay;HIC;Ingreso alto;4
+USA;United States;HIC;Ingreso alto;4
+UZB;Uzbekistan;LMC;Ingreso medio-bajo;2
+VCT;St. Vincent and the Grenadines;UMC;Ingreso medio-alto;3
+VEN;Venezuela, RB;LMC;Ingreso medio-bajo;2
+VGB;British Virgin Islands;HIC;Ingreso alto;4
+VIR;Virgin Islands (U.S.);HIC;Ingreso alto;4
+VNM;Viet Nam;UMC;Ingreso medio-alto;3
+VUT;Vanuatu;LMC;Ingreso medio-bajo;2
+WSM;Samoa;UMC;Ingreso medio-alto;3
+XKX;Kosovo;UMC;Ingreso medio-alto;3
+YEM;Yemen, Rep.;LIC;Ingreso bajo;1
+ZAF;South Africa;UMC;Ingreso medio-alto;3
+ZMB;Zambia;LMC;Ingreso medio-bajo;2
+ZWE;Zimbabwe;LMC;Ingreso medio-bajo;2
